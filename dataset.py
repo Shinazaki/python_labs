@@ -40,7 +40,7 @@ for col in df.select_dtypes(include=["number"]).columns:
 for col in df.select_dtypes(include=["object", "string"]).columns:
     if df[col].isnull().any():
         mode_val = df[col].mode()[0]
-        df[col] = df[col].fillna(mode_val)
+        df[col] = df[col].fillna(mode_val)        
 
 print(f"Осталось пропущенных значений после заполнения: {df.isnull().sum().sum()}")
 print("-" * 50)
