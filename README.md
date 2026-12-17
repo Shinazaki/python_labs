@@ -1,0 +1,1 @@
+https://www.kaggle.com/datasets/sophiahealy/genshin-impact-character-data
